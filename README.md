@@ -1,5 +1,4 @@
-# recipe-ideas
-# html code
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -103,81 +102,4 @@
 </body>
 </html>
 
-# css style code 
-body {
-    font-family: 'Georgia', serif;
-    margin: 0;
-    padding: 0;
-    background-color: #fff3e0;
-    color: #3c2f2f;
-}
 
-header {
-    background-color: #d81b60;
-    color: white;
-    text-align: center;
-    padding: 2rem;
-    border-bottom: 5px solid #fbc02d;
-}
-
-h1 {
-    margin: 0;
-    font-size: 2.8rem;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
-}
-
-.container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 20px;
-}
-
-.recipe-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 25px;
-}
-
-.recipe-card {
-    background-color: #fff8e1;
-    border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
-    padding: 25px;
-    border: 2px solid #fbc02d;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.recipe-card:hover {
-    transform: scale(1.05);
-    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
-}
-
-.recipe-card h2 {
-    color: #b71c1c;
-    margin-top: 0;
-    font-size: 1.8rem;
-    border-bottom: 2px dashed #fbc02d;
-    padding-bottom: 5px;
-}
-
-.recipe-card h3 {
-    color: #4a2c2a;
-    font-size: 1.2rem;
-    margin: 10px 0;
-}
-
-.recipe-card ul, .recipe-card ol {
-    margin: 10px 0;
-    padding-left: 25px;
-    line-height: 1.6;
-}
-
-footer {
-    text-align: center;
-    padding: 1.5rem; 
-    color: black;
-    position:static;
-    bottom: 0;
-    width: 100%;
-    
-}
